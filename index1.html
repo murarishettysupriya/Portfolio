@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supriya Murarishetty | Enterprise Analyst Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: white;
+      text-align: center;
+      padding: 70px 20px 50px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 900px;
+      margin: 0 auto 10px;
+    }
+
+    .contact-top {
+      margin-top: 18px;
+      font-size: 0.95rem;
+    }
+
+    .contact-top a {
+      color: #dbeafe;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: white;
+      padding: 15px 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1d4ed8;
+      margin: 0 14px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #0f172a;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    section {
+      background: white;
+      padding: 30px;
+      margin-bottom: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+    }
+
+    section h2 {
+      font-size: 1.8rem;
+      color: #0f172a;
+      margin-bottom: 18px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background: #f8fbff;
+      border-left: 5px solid #2563eb;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      color: #111827;
+      margin-bottom: 6px;
+    }
+
+    .card h4 {
+      color: #2563eb;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .card ul {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    .card ul li {
+      margin-bottom: 8px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .skill-box {
+      background: #f8fafc;
+      padding: 18px;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .skill-box h3 {
+      margin-bottom: 10px;
+      color: #1d4ed8;
+      font-size: 1rem;
+    }
+
+    .skill-box p {
+      font-size: 0.95rem;
+    }
+
+    .project {
+      background: #f8fbff;
+      border: 1px solid #dbeafe;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .project h3 {
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+
+    .contact-list p,
+    .contact-list a {
+      font-size: 1rem;
+      color: #1f2937;
+      text-decoration: none;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .contact-list a:hover {
+      color: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      background: #0f172a;
+      color: white;
+      padding: 22px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.1rem;
+      }
+
+      .grid-2,
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px 10px;
+      }
+
+      section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Supriya Murarishetty</h1>
+    <p>Business / Enterprise Analyst with 3+ years of experience in enterprise systems, data analysis, business process optimization, UAT, workflow documentation, and SDLC support.</p>
+    <div class="contact-top">
+      <a href="mailto:mshettysupriya@gmail.com">mshettysupriya@gmail.com</a>
+      <a href="tel:+13159279394">+1 (315) 927-9394</a>
+      <a href="https://www.linkedin.com/in/supriya-murarishetty-6b7b22227" target="_blank">LinkedIn Profile</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#study">Study</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a Business and Enterprise Analyst with over 3 years of experience supporting enterprise applications, data-driven initiatives, business process improvement, dashboard reporting, and end-to-end SDLC activities. I have hands-on experience in requirements analysis, SOP and workflow documentation, UAT coordination, stakeholder collaboration, and translating business needs into practical technical solutions. My background includes Power BI, Tableau, SQL, Excel, SAS, cloud platforms, and enterprise process optimization.
+      </p>
+    </section>
+
+    <section id="study">
+      <h2>Study</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Master's in Information Technology Management</h3>
+          <h4>Webster University, San Antonio, TX</h4>
+          <p>Jan 2023 - May 2024</p>
+        </div>
+        <div class="card">
+          <h3>Bachelor of Technology in Computer Science and Engineering</h3>
+          <h4>Teegala Krishna Reddy Engineering College (JNTUH), Hyderabad, India</h4>
+          <p>Jul 2018 - Aug 2022</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="card">
+        <h3>Enterprise / Business Analyst</h3>
+        <h4>Smart Tech Skills - Client: Oklahoma Department of Transportation | July 2025 - Present</h4>
+        <ul>
+          <li>Lead cross-functional coordination for statewide enterprise initiatives across business, IT, security, and external vendors.</li>
+          <li>Lead requirements gathering and analysis for enterprise applications, dashboards, and data-driven initiatives aligned with business objectives and enterprise standards.</li>
+          <li>Analyze business processes and workflows to identify inefficiencies and recommend process and system improvements.</li>
+          <li>Perform software development analysis activities including business requirements documentation, functional specifications, UAT coordination, implementation, and post-implementation support.</li>
+          <li>Participate in UAT testing and validation to ensure solutions meet documented business requirements.</li>
+          <li>Create and document current-state and future-state workflows to support process improvement and system implementation.</li>
+          <li>Support enterprise-wide data modernization efforts to migrate and centralize agency data on Google Cloud Platform.</li>
+          <li>Create and maintain user guides and SOPs for enterprise systems and business processes.</li>
+          <li>Lead change management to drive adoption, stakeholder alignment, and measurable business impact.</li>
+          <li>Develop Power BI dashboards by translating business requirements into KPIs and validating data accuracy for reporting.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Business System Analyst</h3>
+        <h4>United Tek Info Hub LLC | Aug 2024 - July 2025</h4>
+        <ul>
+          <li>Led end-to-end SDLC activities including requirements elicitation, BRD documentation, UAT coordination, deployment support, and post-release validation for financial services applications.</li>
+          <li>Partnered with business stakeholders, product owners, and technical teams to translate business needs into functional and non-functional requirements.</li>
+          <li>Conducted stakeholder analysis using RACI matrices to define ownership, dependencies, and communication plans.</li>
+          <li>Facilitated requirements workshops, walkthroughs, and review sessions to validate scope, assumptions, and acceptance criteria.</li>
+          <li>Improved data migration processes using ELK Stack, increasing processing speed by 30% and improving data accessibility.</li>
+          <li>Integrated ERP systems with reporting tools to provide real-time operational insights.</li>
+          <li>Created BPMN-based business process models using Visio to document current and future state workflows.</li>
+          <li>Used data modeling and process flow diagrams to present current vs. future state analysis during Agile planning.</li>
+          <li>Supported change management by aligning stakeholder expectations with project milestones and benefits realization.</li>
+          <li>Automated SMS, email, and alert workflows, reducing manual tasks by 35% and improving operational efficiency by 20%.</li>
+          <li>Assisted in ERP system configuration and customization to support business requirements and process improvement.</li>
+          <li>Led UAT including test strategy, test case review, execution, defect triage, and business sign-off.</li>
+          <li>Designed Tableau and Power BI dashboards, reducing reporting time by 25% and improving decision-making.</li>
+          <li>Facilitated Agile ceremonies, improving task completion rates by 20% and enhancing sprint planning efficiency.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Business Analysis</h3>
+          <p>Requirement Analysis, Gap Analysis, BRDs, Data Flow Diagrams, Business Process Improvement, Risk Management, Use Cases, Test Plans, Cost-Benefit Analysis, SOP Documentation, Workflow & Process Modeling</p>
+        </div>
+        <div class="skill-box">
+          <h3>Programming & Querying</h3>
+          <p>Python, R, SQL</p>
+        </div>
+        <div class="skill-box">
+          <h3>BI & Reporting Tools</h3>
+          <p>Tableau, Power BI, Excel, Access, SAS</p>
+        </div>
+        <div class="skill-box">
+          <h3>Databases</h3>
+          <p>Oracle, MySQL, SQL Server</p>
+        </div>
+        <div class="skill-box">
+          <h3>Cloud & Testing</h3>
+          <p>Azure, GCP, HP Quality Center, Cucumber</p>
+        </div>
+        <div class="skill-box">
+          <h3>Project & Collaboration Tools</h3>
+          <p>MS Word, PowerPoint, Visio, SharePoint, Jira, Trello, ServiceNow, Git</p>
+        </div>
+        <div class="skill-box">
+          <h3>Methodologies</h3>
+          <p>Agile, Scrum, SDLC, Waterfall, JAD, RUP, Prototyping</p>
+        </div>
+        <div class="skill-box">
+          <h3>Additional Strengths</h3>
+          <p>Data Visualization, Data Modeling, Predictive Analytics, Statistical Analysis, Reporting, Dashboard Creation, Stakeholder Management, Cross-Functional Collaboration, Communication</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Enterprise Applications & Dashboard Initiatives</h3>
+        <p>Supported enterprise applications, dashboards, and statewide business initiatives by leading requirements gathering, KPI definition, workflow analysis, and stakeholder coordination.</p>
+      </div>
+
+      <div class="project">
+        <h3>ODOT Data Modernization Support</h3>
+        <p>Contributed to enterprise-wide data modernization efforts focused on migrating and centralizing agency data on Google Cloud Platform while supporting process documentation and change adoption.</p>
+      </div>
+
+      <div class="project">
+        <h3>Business Process Modeling & Improvement</h3>
+        <p>Created current-state and future-state workflows, BPMN diagrams, and process models to identify inefficiencies and recommend business and system improvements.</p>
+      </div>
+
+      <div class="project">
+        <h3>UAT & SDLC Delivery Support</h3>
+        <p>Led and supported UAT planning, test reviews, defect triage, deployment support, post-release validation, and sign-off activities across enterprise and financial applications.</p>
+      </div>
+
+      <div class="project">
+        <h3>Reporting & Analytics Solutions</h3>
+        <p>Developed Tableau and Power BI dashboards that improved reporting speed, validated data quality, and delivered actionable insights for business decision-making.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-list">
+        <a href="mailto:mshettysupriya@gmail.com">Email: mshettysupriya@gmail.com</a>
+        <a href="tel:+13159279394">Phone: +1 (315) 927-9394</a>
+        <a href="https://www.linkedin.com/in/supriya-murarishetty-6b7b22227" target="_blank">LinkedIn: www.linkedin.com/in/supriya-murarishetty-6b7b22227</a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 Supriya Murarishetty | Enterprise Analyst Portfolio</p>
+  </footer>
+</body>
+</html>
